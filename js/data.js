@@ -247,7 +247,7 @@ window.PORTFOLIO_DATA = {
       summaryAr:
         "نمذجة تعارضات امتحانات الكلية كمخطط شبكي باستخدام Python وNetworkX لتقليل التعارضات وتوزيع الفترات الزمنية بكفاءة.",
       tags: ["Python", "NetworkX", "Pandas", "Matplotlib", "arabic_reshaper", "Excel"],
-      repo: "https://github.com/Mohamed-Yasser-SE",
+      repo: "https://github.com/Mohamed-Yasser-SE/Exam-Schedule-Optimization-Using-Network-Analysis-Techniques",
       approachEn: [
         "Constructed course-conflict adjacency matrices from student registration tables in Excel & Pandas.",
         "Represented overlapping courses as nodes and shared enrollments as edges in NetworkX.",
@@ -284,7 +284,7 @@ window.PORTFOLIO_DATA = {
       summaryAr:
         "تطبيق Streamlit تفاعلي يتيح رفع ملفات CSV وتنظيف البيانات واختيار الميزات وتدريب نماذج تعلّم الآلة واستعراض النتائج بصرياً.",
       tags: ["Python", "Streamlit", "Pandas", "Scikit-learn", "Matplotlib"],
-      repo: "https://github.com/Mohamed-Yasser-SE",
+      repo: "https://github.com/Mohamed-Yasser-SE/Data-Analysis-app",
       approachEn: [
         "Built drag-and-drop CSV ingestion with automatic column typing and summary profiling.",
         "Added interactive preprocessing controls for handling missing values and data cleaning.",
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
       summaryAr:
         "لوحة تحكم ديناميكية بـ Power BI وExcel باستخدام Power Query ومقاييس DAX ونمذجة البيانات لتحليل سلوك العملاء وأسباب التسرّب.",
       tags: ["Power BI", "DAX", "Power Query", "Data Modeling", "Excel"],
-      repo: "https://github.com/Mohamed-Yasser-SE",
+      repo: "https://github.com/Mohamed-Yasser-SE/Customer-Analysis-Dashboard",
       approachEn: [
         "Transformed raw customer account tables through Power Query ETL pipelines.",
         "Architected a clean relational data model connecting demographics, tenure, and billing.",
@@ -358,7 +358,7 @@ window.PORTFOLIO_DATA = {
       summaryAr:
         "تحليل استكشافي شامل لكتالوج Netflix باستخدام Python وSQL لدراسة شعبية التصنيفات وتوزيع المحتوى حسب الدولة وأنماط التقييمات.",
       tags: ["Python", "SQL", "Pandas", "Matplotlib", "Seaborn"],
-      repo: "https://github.com/Mohamed-Yasser-SE",
+      repo: "https://github.com/Mohamed-Yasser-SE/Netflix-Data-Analysis",
       approachEn: [
         "Queried structured catalog tables using SQL to slice titles, release years, and regions.",
         "Cleaned multi-valued genre/country fields and missing metadata with Pandas.",
@@ -395,7 +395,7 @@ window.PORTFOLIO_DATA = {
       summaryAr:
         "تنظيف شامل ومعالجة القيم المفقودة وتحليل استكشافي بصري ونمذجة عوامل النجاة حسب الدرجة والجنس والخصائص الديموغرافية.",
       tags: ["Python", "Pandas", "Scikit-learn", "Seaborn", "Matplotlib"],
-      repo: "https://github.com/Mohamed-Yasser-SE",
+      repo: "https://github.com/Mohamed-Yasser-SE/Titanic-Data-Analysis",
       approachEn: [
         "Audited missing entries across age, cabin, and embarkation features before imputation.",
         "Encoded categorical attributes and engineered interpretable demographic bands.",
