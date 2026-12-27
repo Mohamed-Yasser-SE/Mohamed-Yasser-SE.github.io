@@ -1,43 +1,55 @@
-# Mohamed Yasser Ali — Clarity Through Data Portfolio
+<div align="center">
 
-A modern, high-motion, zero-build Data Science portfolio engineered with vanilla HTML5, CSS3, and ES6+ JavaScript. Ready to deploy straight to **GitHub Pages**, **Netlify**, or **Vercel** in under a minute.
+<img src="assets/favicon.svg" width="72" alt="MY logo" />
 
-## Highlights
-- **Dark & Light Mode** with smooth circular View Transition animation and `localStorage` persistence (defaults to user preference).
-- **3 Live Accent Palettes** (`Clarity Cyan × Indigo`, `Analytical Emerald × Teal`, `Neural Violet × Rose`) switchable directly from the navbar.
-- **Bilingual EN / عربي Toggle** with automatic `LTR` / `RTL` layout switching and Arabic typography (`Cairo`).
-- **Interactive Animations & Canvas FX**:
-  - Cursor-reactive node constellation background (`<canvas>`)
-  - Hero live telemetry signal stream + 3D parallax card
-  - Infinite pause-on-hover tech marquee
-  - Scroll-triggered count-up metrics & self-drawing timeline spine
-  - 3D tilt project cards with radial cursor spotlight glare
-  - HiDPI interactive Capability Radar Chart (`<canvas>`)
-  - **Project Case-Study Modals** with interactive demos (including an animated **Graph Coloring** simulation for Schedule Optimization)
-  - **`Ctrl+K` / `⌘K` Command Palette** for fast navigation, theme toggling, and quick copy actions
-- **Accessibility & Performance**: respects `prefers-reduced-motion`, semantic HTML, ARIA labels, keyboard `Esc` closing, responsive from mobile `360px` to widescreen.
+# Mohamed Yasser Ali — Clarity Through Data
 
-## Project Structure
+**Data Scientist & Data Analyst** · Faculty of Computers and Data Science, Alexandria University
+
+[**🌐 Live Site**](https://mohamed-yasser-se.github.io) · [LinkedIn](https://www.linkedin.com/in/mohamed--yasser) · [Email](mailto:mohamedshahen11223344@gmail.com)
+
+</div>
+
+---
+
+My personal portfolio, built with plain HTML, CSS and JavaScript — no frameworks and no build step.
+
+## ✨ Features
+
+- 🌗 Dark and light modes, with three accent palettes
+- 🌍 English and Arabic, with full RTL layout
+- ⌨️ Command palette (`Ctrl + K` / `⌘ K`)
+- 📊 Canvas animations and an interactive skills radar chart
+- 🗂️ Filterable project cards with case-study pop-ups (their demos are illustrative, not real project output)
+- ♿ Responsive, and respects reduced-motion settings
+
+## 🚀 Projects
+
+| Project | What it covers |
+|---|---|
+| [Exam Schedule Optimization](https://github.com/Mohamed-Yasser-SE/Exam-Schedule-Optimization-Using-Network-Analysis-Techniques) | College exam scheduling with network analysis |
+| [Data Science Web App](https://github.com/Mohamed-Yasser-SE/Data-Analysis-app) | Streamlit app for CSV upload, feature selection and visualization (in progress) |
+| [Customer Insights Dashboard](https://github.com/Mohamed-Yasser-SE/Customer-Analysis-Dashboard) | Interactive Power BI dashboard |
+| [Netflix Data Analysis](https://github.com/Mohamed-Yasser-SE/Netflix-Data-Analysis) | Exploring the movies and shows catalog with Python |
+| [Titanic Data Analysis](https://github.com/Mohamed-Yasser-SE/Titanic-Data-Analysis) | Data cleaning and survival pattern exploration |
+
+## 📁 Structure
+
 ```
-mohamed-yasser-portfolio/
-├── index.html          # Main semantic HTML page
-├── css/
-│   └── styles.css      # Design system, themes, glassmorphism & animations
+├── index.html          # Page markup
+├── css/styles.css      # Design system, themes and animations
 ├── js/
-│   ├── data.js         # ★ Single file to edit bio, links, projects, skills, certs
-│   ├── animations.js   # Canvas network, telemetry stream, radar & interactive demos
-│   └── app.js          # Theme/palette/language state, modals, filters & Ctrl+K
-├── assets/
-│   └── favicon.svg     # Custom MY monogram favicon
-└── README.md
+│   ├── data.js         # Content: profile, projects, skills, certificates
+│   ├── animations.js   # Canvas effects, radar chart and demos
+│   └── app.js          # Theme, language, filters and pop-ups
+└── assets/favicon.svg
 ```
 
-## Quick Start
-- Open `index.html` directly in any browser (or use VS Code **Live Server**).
-- To update content, GitHub repository links for each project, or metrics, edit **`js/data.js`** only.
-- Note: Interactive charts inside the Case Study modals are clearly marked as **Interactive Conceptual Demos (Illustrative)** — replace the sample arrays in `js/animations.js` (`renderProjectDemo`) once you want to display exact notebook outputs.
+## 🛠️ Run Locally
 
-## Free Deployment (60 Seconds)
-1. **GitHub Pages:** Push the folder contents to a repository, go to **Settings → Pages → Deploy from branch (`main` / root)**.
-2. **Netlify Drop:** Drag and drop the unzipped folder onto `app.netlify.com/drop`.
-3. **Vercel:** Import the GitHub repo and deploy as a static site (no build command needed).
+```bash
+git clone https://github.com/Mohamed-Yasser-SE/Mohamed-Yasser-SE.github.io.git
+cd Mohamed-Yasser-SE.github.io
+```
+
+Then open `index.html` in your browser. Most content lives in `js/data.js`; some text and contact details are also written in `index.html`.
