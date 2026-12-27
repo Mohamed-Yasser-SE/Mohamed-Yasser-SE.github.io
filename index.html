@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-palette="clarity">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Yasser Ali — Data Scientist &amp; Analyst | Clarity Through Data</title>
+  <meta name="description" content="Portfolio of Mohamed Yasser Ali — Data Scientist & Data Analyst from Alexandria University (FCDS). Python, SQL, Power BI, Machine Learning, and Network Analysis." />
+  <meta name="theme-color" content="#060a13" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <!-- Optional Google Fonts (graceful system-font fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Animated Ambient Layers -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aurora" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">MY</span>
+        <span>Mohamed Yasser</span>
+        <span class="brand-sub">/ clarity-through-data</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link active" href="#hero" data-i18n="navAbout">Overview</a></li>
+        <li><a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a class="nav-link" href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a class="nav-link" href="#journey" data-i18n="navJourney">Journey</a></li>
+        <li><a class="nav-link" href="#certs" data-i18n="navCerts">Certifications</a></li>
+        <li><a class="nav-link" href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open Command Palette">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span data-i18n="cmdLabel">Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <div class="palette-wrap">
+          <button type="button" class="icon-btn" id="palette-toggle" aria-label="Switch Accent Palette" title="Accent Colors">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+          </button>
+          <div class="palette-menu" id="palette-menu">
+            <div class="palette-title" data-i18n="paletteHeading">Accent Theme</div>
+            <button type="button" class="palette-option active" data-palette="clarity">
+              <span>Clarity Cyan</span>
+              <span class="swatch-dots"><span style="background:#22d3ee"></span><span style="background:#6366f1"></span></span>
+            </button>
+            <button type="button" class="palette-option" data-palette="emerald">
+              <span>Analytical Emerald</span>
+              <span class="swatch-dots"><span style="background:#10b981"></span><span style="background:#06b6d4"></span></span>
+            </button>
+            <button type="button" class="palette-option" data-palette="violet">
+              <span>Neural Violet</span>
+              <span class="swatch-dots"><span style="background:#a78bfa"></span><span style="background:#f43f5e"></span></span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Toggle Language">AR</button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle Dark and Light Mode" title="Toggle Dark / Light Mode">
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#hero" data-i18n="navAbout">Overview</a>
+    <a href="#projects" data-i18n="navProjects">Projects</a>
+    <a href="#skills" data-i18n="navSkills">Skills</a>
+    <a href="#journey" data-i18n="navJourney">Journey</a>
+    <a href="#certs" data-i18n="navCerts">Certifications</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal visible">
+          <div class="status-pill">
+            <span class="status-pulse"></span>
+            <span data-i18n="badgeAvailable">Available for Data Analyst &amp; DS Roles · Alexandria, EG</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroHeadlinePrefix">Turning Raw Data Into</span><br />
+            <span class="gradient-text" data-i18n="heroHeadlineGrad">Clear Decisions</span>
+          </h1>
+
+          <div class="hero-role-row">
+            <span class="role-prefix">&gt;_</span>
+            <span id="typing-role">Data Scientist</span><span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            B.Sc. student at Alexandria University's Faculty of Computers and Data Science (2023–2027), building analytical pipelines, machine learning tools, network optimization systems, and interactive Power BI dashboards.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span data-i18n="ctaProjects">Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic" data-i18n="ctaContact">Get In Touch</a>
+          </div>
+
+          <div class="hero-socials">
+            <a class="social-pill" href="https://github.com/Mohamed-Yasser-SE" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-pill" href="https://www.linkedin.com/in/mohamed--yasser" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-pill" href="mailto:mohamedshahen11223344@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Live Telemetry Visual -->
+        <div class="hero-visual reveal visible reveal-delay-2">
+          <div class="telemetry-card" id="hero-tilt-card">
+            <div class="telemetry-top">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <div class="live-tag">
+                <span class="dot" style="width:6px;height:6px;border-radius:50%;background:var(--accent-1);display:inline-block;"></span>
+                <span data-i18n="telLabel">LIVE TELEMETRY</span>
+              </div>
+            </div>
+            <div class="telemetry-canvas-wrap">
+              <div class="telemetry-caption" data-i18n="telCaption">SIGNAL STREAM · PYTHON / SQL / BI</div>
+              <canvas id="hero-telemetry-canvas"></canvas>
+            </div>
+            <div class="telemetry-kpis">
+              <div class="tkpi">
+                <div class="tkpi-label" data-i18n="tkpi1Label">University</div>
+                <div class="tkpi-val" data-i18n="tkpi1Val">FCDS Alex '27</div>
+              </div>
+              <div class="tkpi">
+                <div class="tkpi-label" data-i18n="tkpi2Label">Core Focus</div>
+                <div class="tkpi-val" data-i18n="tkpi2Val">ML &amp; Analytics</div>
+              </div>
+              <div class="tkpi">
+                <div class="tkpi-label" data-i18n="tkpi3Label">Primary Stack</div>
+                <div class="tkpi-val" data-i18n="tkpi3Val">Python · SQL</div>
+              </div>
+              <div class="tkpi">
+                <div class="tkpi-label" data-i18n="tkpi4Label">BI Suite</div>
+                <div class="tkpi-val" data-i18n="tkpi4Val">Power BI · DAX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-badge-row" aria-label="Core Technologies">
+            <div class="float-badge fb-1"><span class="bdot" style="background:var(--accent-1)"></span>Python · NetworkX</div>
+            <div class="float-badge fb-2"><span class="bdot" style="background:var(--accent-3)"></span>Power BI · DAX</div>
+            <div class="float-badge fb-3"><span class="bdot" style="background:var(--accent-2)"></span>SQL · Scikit-learn</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Marquee Ribbon -->
+    <div class="marquee-band" aria-label="Core Technologies">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- Stats Counters -->
+    <section class="section" style="padding:4.2rem 0 1.5rem;">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="glass-card stat-card reveal">
+            <div class="stat-number gradient-text"><span class="count-num" data-target="5">0</span><span data-i18n="stat1Suffix">+</span></div>
+            <div class="stat-label" data-i18n="stat1Label">Featured Projects</div>
+            <div class="stat-note" data-i18n="stat1Note">ML, NetworkX, SQL &amp; Power BI</div>
+          </div>
+          <div class="glass-card stat-card reveal reveal-delay-1">
+            <div class="stat-number gradient-text"><span class="count-num" data-target="5">0</span><span data-i18n="stat2Suffix"></span></div>
+            <div class="stat-label" data-i18n="stat2Label">Verified Certificates</div>
+            <div class="stat-note" data-i18n="stat2Note">Coursera &amp; DataCamp Skill Tracks</div>
+          </div>
+          <div class="glass-card stat-card reveal reveal-delay-2">
+            <div class="stat-number gradient-text"><span class="count-num" data-target="120">0</span><span data-i18n="stat3Suffix">+</span></div>
+            <div class="stat-label" data-i18n="stat3Label">NTI Training Hours</div>
+            <div class="stat-note" data-i18n="stat3Note">Advanced Data Analytics Track</div>
+          </div>
+          <div class="glass-card stat-card reveal reveal-delay-3">
+            <div class="stat-number gradient-text"><span class="count-num" data-target="4">0</span><span data-i18n="stat4Suffix"> yrs</span></div>
+            <div class="stat-label" data-i18n="stat4Label">Academic &amp; Applied DS</div>
+            <div class="stat-note" data-i18n="stat4Note">FCDS Alexandria · 2023–2027</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow"><span class="dot"></span><span data-i18n="projectsEyebrow">SELECTED WORK</span></div>
+          <h2 class="section-title" data-i18n="projectsTitle">Data Projects &amp; Case Studies</h2>
+          <p class="section-subtitle" data-i18n="projectsSub">Click any project to explore its methodology, stack, and an interactive conceptual visual lab.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Project Filter">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="ml" data-i18n="filterML">ML &amp; Apps</button>
+          <button type="button" class="filter-btn" data-filter="bi" data-i18n="filterBI">Analytics &amp; BI</button>
+          <button type="button" class="filter-btn" data-filter="opt" data-i18n="filterOpt">Graph &amp; Optimization</button>
+        </div>
+
+        <div class="projects-grid reveal" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow"><span class="dot"></span><span data-i18n="skillsEyebrow">TECHNICAL ARSENAL</span></div>
+          <h2 class="section-title" data-i18n="skillsTitle">Capabilities &amp; Stack</h2>
+          <p class="section-subtitle" data-i18n="skillsSub">Balanced foundation spanning statistical modeling, relational querying, network analysis, and executive visualization.</p>
+        </div>
+
+        <div class="skills-layout reveal">
+          <div class="glass-card radar-panel">
+            <div class="radar-head">
+              <h3 data-i18n="radarTitle">Domain Coverage</h3>
+              <span data-i18n="radarHint">Hover nodes</span>
+            </div>
+            <canvas id="skills-radar-canvas"></canvas>
+          </div>
+
+          <div class="glass-card skills-panel">
+            <div class="skill-tabs" role="tablist">
+              <button type="button" class="skill-tab active" data-tab="core" data-i18n="tabCore">Data &amp; BI Stack</button>
+              <button type="button" class="skill-tab" data-tab="ml" data-i18n="tabML">ML &amp; Science</button>
+              <button type="button" class="skill-tab" data-tab="cs" data-i18n="tabCS">CS Foundations</button>
+              <button type="button" class="skill-tab" data-tab="soft" data-i18n="tabSoft">Soft Skills</button>
+            </div>
+            <div id="skills-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY TIMELINE -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow"><span class="dot"></span><span data-i18n="journeyEyebrow">PATHWAY</span></div>
+          <h2 class="section-title" data-i18n="journeyTitle">Experience, Trainings &amp; Education</h2>
+          <p class="section-subtitle" data-i18n="journeySub">A continuous progression combining academic rigor at Alexandria University with national initiatives and applied mentorship.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-spine"><div class="timeline-progress" id="timeline-progress"></div></div>
+          <div id="timeline-items"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certs">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow"><span class="dot"></span><span data-i18n="certsEyebrow">CREDENTIALS</span></div>
+          <h2 class="section-title" data-i18n="certsTitle">Certifications &amp; Skill Tracks</h2>
+          <p class="section-subtitle" data-i18n="certsSub">Verified technical foundations in Python, SQL, Power BI, and Excel analytics.</p>
+        </div>
+        <div class="certs-grid reveal" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow"><span class="dot"></span><span data-i18n="contactEyebrow">LET'S CONNECT</span></div>
+          <h2 class="section-title" data-i18n="contactTitle">Start a Data Conversation</h2>
+          <p class="section-subtitle" data-i18n="contactSub">Open to data analytics internships, freelance dashboards, collaborative research, and entry-level Data Science roles.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="glass-card contact-info-card">
+            <h3 style="font-family:var(--font-display);font-size:1.3rem;margin-bottom:0.4rem;" data-i18n="contactInfoHead">Direct Channels</h3>
+            <p style="color:var(--text-secondary);font-size:0.94rem;" data-i18n="contactInfoDesc">Reach out directly or copy any contact channel in one click.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                  <div style="min-width:0;">
+                    <div class="ci-label" data-i18n="lblEmail">Email</div>
+                    <div class="ci-val" title="mohamedshahen11223344@gmail.com">mohamedshahen11223344@gmail.com</div>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="mohamedshahen11223344@gmail.com" data-i18n="copy">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                  <div>
+                    <div class="ci-label" data-i18n="lblPhone">Phone</div>
+                    <div class="ci-val" dir="ltr">+20 122 479 0028</div>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+201224790028" data-i18n="copy">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                  <div>
+                    <div class="ci-label" data-i18n="lblLocation">Location</div>
+                    <div class="ci-val" id="contact-location-val">Alexandria, Egypt</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card contact-form-card">
+            <form id="contact-form" class="form-grid">
+              <div class="form-row">
+                <div class="field">
+                  <label for="f-name" data-i18n="formName">Your Name</label>
+                  <input id="f-name" type="text" required data-i18n-placeholder="formNamePh" placeholder="e.g. Sarah Ahmed" />
+                </div>
+                <div class="field">
+                  <label for="f-email" data-i18n="formEmail">Your Email</label>
+                  <input id="f-email" type="email" required data-i18n-placeholder="formEmailPh" placeholder="name@company.com" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-subject" data-i18n="formSubject">Subject</label>
+                <input id="f-subject" type="text" required data-i18n-placeholder="formSubjectPh" placeholder="Data Analyst Role / Freelance Dashboard" />
+              </div>
+              <div class="field">
+                <label for="f-msg" data-i18n="formMsg">Message</label>
+                <textarea id="f-msg" required data-i18n-placeholder="formMsgPh" placeholder="Tell me briefly about your project or opportunity..."></textarea>
+              </div>
+              <div>
+                <button type="submit" class="btn btn-primary magnetic" style="width:100%;">
+                  <span data-i18n="formSend">Compose Email Message</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </button>
+                <p class="form-note" data-i18n="formNote">Opens your email client pre-filled with this message — works instantly without needing a backend.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div data-i18n="footerText">Designed &amp; built with Clarity Through Data · Mohamed Yasser Ali</div>
+      <a href="#hero" class="back-top">
+        <span data-i18n="backTop">Back to top</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m18 15-6-6-6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-eyebrow">Category</div>
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <p class="modal-desc"></p>
+      <div class="tag-row" id="modal-tags"></div>
+      <div class="modal-demo-box" id="modal-demo-box"></div>
+      <div class="modal-columns">
+        <div class="modal-box">
+          <h4 data-i18n="colApproach">Methodology &amp; Approach</h4>
+          <ul id="modal-approach"></ul>
+        </div>
+        <div class="modal-box">
+          <h4 data-i18n="colTools">Key Focus &amp; Deliverables</h4>
+          <ul id="modal-focus"></ul>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:0.75rem;flex-wrap:wrap;">
+        <a id="modal-repo-btn" class="btn btn-primary" href="https://github.com/Mohamed-Yasser-SE" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span data-i18n="btnRepo">GitHub</span>
+        </a>
+        <button type="button" class="btn btn-secondary modal-close" style="position:static;width:auto;height:auto;border-radius:999px;" data-i18n="close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Command Palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-i18n-placeholder="cmdPlaceholder" placeholder="Type a command, project, or section..." autocomplete="off" />
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="tdot"></span>
+    <span class="ttext">Copied!</span>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
